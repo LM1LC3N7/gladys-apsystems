@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-02
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -129,7 +131,8 @@ the notes of the version's GitHub Release.
   limit, state, alarms) or the totals of all of them.
 - "Test the inverters" button.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-apsystems/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-apsystems/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/LM1LC3N7/gladys-apsystems/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-apsystems/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-apsystems/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-apsystems/compare/v0.1.2...v0.1.3
