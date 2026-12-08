@@ -77,3 +77,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 
 Apache-2.0. The ECU protocol code is ported from two Apache-2.0 projects:
 see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+APsystems and its logo are trademarks of Altenergy Power System Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Altenergy Power System Inc.

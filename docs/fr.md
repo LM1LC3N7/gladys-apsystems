@@ -233,3 +233,5 @@ quand l'action de lecture est la première de la scène).
 Tout reste sur votre réseau local : l'intégration ne parle qu'aux adresses
 que vous avez saisies, en HTTP sur le port 8050 (EZ1) et en TCP sur le port
 8899 (ECU).
+
+APsystems et son logo sont des marques de Altenergy Power System Inc. Cette intégration est non officielle, sans lien avec Altenergy Power System Inc. ni approuvée par Altenergy Power System Inc.

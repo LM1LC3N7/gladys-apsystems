@@ -217,3 +217,5 @@ the read action is the first of the scene).
 Everything stays on your local network: the integration only talks to the
 addresses you typed, over HTTP on port 8050 (EZ1) and TCP on port 8899
 (ECU).
+
+APsystems and its logo are trademarks of Altenergy Power System Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Altenergy Power System Inc.

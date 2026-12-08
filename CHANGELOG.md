@@ -8,6 +8,10 @@ Describe each change under `## [Unreleased]` as you make it. The Release
 workflow moves that section under the version it ships, and the section becomes
 the notes of the version's GitHub Release.
 
+### Changed
+
+- Cover: the official logo of APsystems (with its trademark notice)
+
 ## [Unreleased]
 
 ## [0.1.6] - 2026-12-02

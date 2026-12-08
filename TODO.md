@@ -74,6 +74,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no logo or trademark clause in https://apsystems.com/apsystems-terms-of-service/; logo from the site header https://apsystems.com/wp-content/uploads/2020/06/APsystems-logo-primary.png
 - **SDK `^0.16.0`** (2026-11-03, migration wave 6): it adds the ai, tts and
   music types; no effect here. No device carries `poll_frequency` (the
   integration reads the EZ1 and the ECU on its own timers, no `onPoll`), so

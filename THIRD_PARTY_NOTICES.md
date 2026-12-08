@@ -30,8 +30,7 @@ the ECU.
 - Author: ksheumaker and contributors
 - License: Apache License, Version 2.0 (full text below)
 
-APsystems is a trademark of Altenergy Power System Inc. This integration is
-not affiliated with APsystems nor with the projects above.
+APsystems and its logo are trademarks of Altenergy Power System Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Altenergy Power System Inc., nor affiliated with the projects above.
 
 ## Apache License, Version 2.0
 
